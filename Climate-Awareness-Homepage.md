@@ -17,3 +17,13 @@ We see an opportunity to design and develop an awareness app that educates the c
 * Allowing nearby users to share rides to a common location
 * Allowing users to track their activities and providing a report at the end of the month/year
 
+## Schedule
+* Vlog 1
+* Scrum 1
+* Scrum 2
+* Vlog 2
+* Scrum 3
+* Scrum 4
+* Scrum 5
+* Vlog 3
+
