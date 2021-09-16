@@ -1,4 +1,4 @@
-You can watch our first vlog here:
+You can watch our first vlog [here](https://www.youtube.com/watch?v=VdBLrs5eckA&t=171s&ab_channel=MoeHared).
 
 ### Our Team
 * Anupras Burokas: Quality Assurance Tester
