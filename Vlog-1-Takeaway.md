@@ -1,6 +1,6 @@
 You can watch our first vlog here:
 
-### Team member intros
+### Our Team
 * Anupras Burokas: Quality Assurance Tester
 * Mohamed Bashir: Scrum Master / Assistant Developer
 * Timothy Pasion: Full Stack Developer
