@@ -21,3 +21,8 @@ When we are done, the aim of this project is to educate the Community about clim
 * Our launch audience will be a local Community within Regina, although our ultimate goal would be to expand to a global audience.
 * Our audience will get their information digitally via the app and will be able to access expert's opinions and educational sites.
 
+### The Constraints
+* If the app was launched to Play Store / App Store, then using Google Maps would incur a fee.
+* To implement a chat feature, we would have to use Firebase real-time database, which has a fee.
+
+
