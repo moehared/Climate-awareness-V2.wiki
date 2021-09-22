@@ -19,11 +19,11 @@ We see an opportunity to design and develop an awareness app that educates the c
 
 ## Schedule
 * Sept. 17, 2021: [Vlog 1](https://github.com/moehared/Climate-awareness-V2/wiki/Vlog-1-Takeaway)
-* Scrum 1: S
-* Scrum 2
-* Vlog 2
-* Scrum 3
-* Scrum 4
-* Scrum 5
-* Vlog 3
+* Sept. 24, 2021: Scrum 1
+* Oct. 8, 2021: Scrum 2
+* Oct. 22, 2021: Vlog 2
+* Oct 22, 2021: Scrum 3
+* Nov. 19, 2021: Scrum 4
+* Dec. 3, 2021: Scrum 5
+* Dec. 3, 2021: Vlog 3
 
