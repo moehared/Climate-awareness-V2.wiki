@@ -18,7 +18,7 @@ We see an opportunity to design and develop an awareness app that educates the c
 * Allowing users to track their activities and providing a report at the end of the month/year
 
 ## Schedule
-* [Vlog 1]: Sept. 17, 2021(https://github.com/moehared/Climate-awareness-V2/wiki/Vlog-1-Takeaway)
+* Sept. 17, 2021: [Vlog 1](https://github.com/moehared/Climate-awareness-V2/wiki/Vlog-1-Takeaway)
 * Scrum 1: S
 * Scrum 2
 * Vlog 2
