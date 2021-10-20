@@ -1,5 +1,3 @@
-# Scrum 2 Notes | October 15, 2021
-
 Project Name: Climate Awareness 
 
 Members: Anupras Burokas, Mahamed Bashir, Timothy Pasion
