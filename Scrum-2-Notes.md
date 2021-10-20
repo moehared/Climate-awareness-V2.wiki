@@ -27,7 +27,7 @@ Timothy
 ## Project Changes:
 Since the last vlog/scrum, we:
 * Have updated our GitHub with documents and diagrams
-* Had our first meeting with our mentor, Dr. Craig on Thursday, Oct. 7. Meeting notes can be found here.
+* Had our first meeting with our mentor, Dr. Craig on Thursday, Oct. 7. Meeting notes can be found [here](https://github.com/moehared/Climate-awareness-V2/wiki/Meeting-with-Dr.-Craig---Oct.-7,-2021).
 
 
 ## Documentation Overview:
