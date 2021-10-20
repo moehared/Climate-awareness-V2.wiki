@@ -1,4 +1,4 @@
-# Scrum 1 Notes | October 15, 2021
+# Scrum 2 Notes | October 15, 2021
 
 Project Name: Climate Awareness 
 
