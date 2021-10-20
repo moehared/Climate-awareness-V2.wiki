@@ -1,4 +1,4 @@
-You can watch our second vlog here.
+You can watch our second vlog [here](https://www.youtube.com/watch?v=zmd04wQEFMM).
 
 ## Our Team
 * Anupras Burokas: Quality Assurance Tester
