@@ -1,9 +1,9 @@
 You can watch our second vlog here.
 
 ## Our Team
-Anupras Burokas: Quality Assurance Tester
-Mohamed Bashir: Scrum Master / Assistant Developer
-Timothy Pasion: Full Stack Developer
+* Anupras Burokas: Quality Assurance Tester
+* Mohamed Bashir: Scrum Master / Assistant Developer
+* Timothy Pasion: Full Stack Developer
 
 ## Brief Project Blurb
 Climate change is one of the many important environmental issues that needs to be addressed today. Climate change is caused by the increase of greenhouse gases (GHG) in the atmosphere. The increase of GHG in the atmosphere is due to various human activities that emit the major GHG such as carbon dioxide, methane, nitrous oxide, fluorinated gases, and water vapour.
