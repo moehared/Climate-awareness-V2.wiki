@@ -15,16 +15,10 @@ Focusing on Target 13.3: Improve education, awareness-raising and human and inst
 
 ## Project Activity (Sept. 10 - Oct. 15)
 * Done preliminary design and research documentation
-* Project Requirement documents:
-* Business Case Requirement
+* Project Requirement documents
+* System Design and Architecture
+* Started Iterative Development (Fail Fast!)
 
-The Who
-Our North Star customers will be teenagers and younger adults, such as High School and College/University students.
-We will be gathering opinions from experts in the field (scientists, researchers, professors, etc.) and we will be collecting feedback from users of the app.
-Our launch audience will be a local Community within Regina, although our ultimate goal would be to expand to a global audience.
-Our audience will get their information digitally via the app and will be able to access expert's opinions and educational sites.
-The Constraints
-If the app was to be launched to Play Store / App Store, then using Google Maps would incur a fee.
-To implement a chat feature, we would have to use Firebase real-time database, which has a fee.
-Secure storage of user's personal information and location data.
-Filtering of misinformation and illicit content.
+## Next Up
+* Start Iterative Development
+* Research on how to integrate Google Firebase DB
