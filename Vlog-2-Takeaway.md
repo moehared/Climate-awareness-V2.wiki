@@ -16,7 +16,7 @@ Focusing on Target 13.3: Improve education, awareness-raising and human and inst
 ## Project Activity (Sept. 10 - Oct. 15)
 * Done preliminary design and research documentation
 * Project Requirement documents:
-* * Business Case Requirement
+* Business Case Requirement
 
 The Who
 Our North Star customers will be teenagers and younger adults, such as High School and College/University students.
