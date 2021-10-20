@@ -24,6 +24,5 @@ We see an opportunity to design and develop an awareness app that educates the c
 * Oct. 22, 2021: [Vlog 2](https://github.com/moehared/Climate-awareness-V2/wiki/Vlog-2-Takeaway)
 * Oct 22, 2021: Scrum 3
 * Nov. 19, 2021: Scrum 4
-* Dec. 3, 2021: Scrum 5
 * Dec. 3, 2021: Vlog 3
 
