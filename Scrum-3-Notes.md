@@ -40,5 +40,5 @@ Since the last scrum, we:
     * Complete login and sign up page
         * Complete verification of users
         * Testing 
-* Work on the forum 
-    * Build the basic layout
+    * Work on the forum 
+        * Build the basic layout
