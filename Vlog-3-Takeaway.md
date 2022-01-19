@@ -50,5 +50,17 @@ Yellow: there are some bugs in the UI
 
 ## Next Up
 * Do some code refactoring.
-* Features to implement:
-** ndsnds
+* More manual and unit testing.
+
+## Retrospective: What went well
+* We were able to set up user authentication
+* We were able to get the home page up and user post CRUD capability
+* Incorporated CoolClimate calculator in the application
+
+## Retrospective: What could be improved
+* The CoolClimate API currently takes in postal code only. We would like to expand this to accept country, state/province and city.
+* The CoolClimate API endpoint requires parameters even though we  do not need it.
+* Need to refactor our code to make it more efficient.
+
+
+
