@@ -62,5 +62,12 @@ Yellow: there are some bugs in the UI
 * The CoolClimate API endpoint requires parameters even though we  do not need it.
 * Need to refactor our code to make it more efficient.
 
+## Retrospective: Future MVP's
+* Create forum post CRUD capability
+* Work out any bugs and integrate our CoolClimate API calculator into our application
+* Prepare user testing and quality control checks of our application
 
+## Team Reflection
+* We feel on track as we have completed our MVP 1 tasks
+* We feel good about finding the CoolClimate API calculator and implementing the API
 
