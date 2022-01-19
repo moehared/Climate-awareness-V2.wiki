@@ -29,8 +29,26 @@ Anupras:
 * Pair Programmed
 * Final GitHub layout/content review for ENSE 400
 
-Mahamed
+Mahamed:
+* Investigated and worked on CoolClimate API calculator
+* Integrate Carbon Footprint Calculator
+* Created questionnaire user interface
+* Pair Programmed
+* Reviewed team members submissions
+
+Timothy:
+* Worked on the basic CRUD operations for user posts
+* Started working on forum posts
+* Researched and tested with CoolClimate API
+* Pair Programmed
+* Reviewed team members submissions
+
+## Status
+
+Yellow: there are some bugs in the UI
+
 
 ## Next Up
-* Start Iterative Development
-* Research on how to integrate Google Firebase DB
+* Do some code refactoring.
+* Features to implement:
+** ndsnds
